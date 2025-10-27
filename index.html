@@ -16,11 +16,18 @@
     body{ background-color:  hsl(0, 0%, 100%); box-sizing: border-box; margin: 0; font-family: Poppins;font-size: 15px;}
     .en_tete{ display:flex; flex-direction: column; gap: 0%; color: hsl(234, 12%, 34%); align-items: center;text-align: center;}
     .content{ display: grid; grid-template-columns: repeat(10, 300px);grid-template-rows: repeat(8,200px); gap: 5%; margin-left: 250px;margin-top: 5%;}
-    .box1{ border-radius: 10px;border-top: 10px solid hsl(0, 78%, 62%);grid-column:2/3 ;grid-row: 1/2; padding-left: 4%;}
-    .box2{ border-radius: 10px;border-top: 10px solid hsl(180, 62%, 55%);grid-column: 1/2;grid-row: 2/3;padding-left: 4%;}
-    .box3{ border-radius: 10px;border-top: 10px solid hsl(212, 86%, 64%); grid-column: 3/4;grid-row: 2/3;padding-left: 4%;}
-    .box4{ border-radius: 10px;border-top: 10px solid  hsl(34, 97%, 64%);grid-column: 2/3;grid-row: 3/4;padding-left: 4%;box-shadow: ;}
-
+    .box1{ border-radius: 10px;border-top: 10px solid hsl(0, 78%, 62%);grid-column:2/3 ;grid-row: 1/2; padding-left: 4%;box-shadow: 0 0 18px #00000044;}
+    .box2{ border-radius: 10px;border-top: 10px solid hsl(180, 62%, 55%);grid-column: 1/2;grid-row: 2/3;padding-left: 4%;box-shadow: 0 0 18px #00000044;}
+    .box3{ border-radius: 10px;border-top: 10px solid hsl(212, 86%, 64%); grid-column: 3/4;grid-row: 2/3;padding-left: 4%;box-shadow: 0 0 18px #00000044;}
+    .box4{ border-radius: 10px;border-top: 10px solid  hsl(34, 97%, 64%);grid-column: 2/3;grid-row: 3/4;padding-left: 4%;box-shadow: 0 0 18px #00000044;}
+    @media(max-width: 700px){
+      .content{
+        display: flex;
+        flex-direction: column;
+        gap: 10%;
+        margin-left: 0;
+        justify-content: space-between;
+      }
     
   </style>
 </head>
